@@ -4,7 +4,7 @@
 # Setup
 When you want to see image on remote server you can use remote viewer feature of EdolView. This feature uses socket communication between EdolView and remote server. A host name and a port number can be found on toolbar.
 
-![image](https://github.com/edoli/edolview/assets/2304569/5bf31976-9b92-460f-bfe6-05b06e572cc7)
+<img alt="image" src="https://github.com/user-attachments/assets/f2b22257-3cea-4352-b987-f780c371ee37" />
 
 First step is setup reverse SSH tunneling. This allows remote server to access local image viewer. 
 ```
@@ -21,11 +21,7 @@ To send image from python script to edolview, install script for edolview
 ```bash
 pip install edolview
 ```
-Use `send` function with address. The address is located on toolbar.
-
-<img alt="image" src="https://github.com/user-attachments/assets/f2b22257-3cea-4352-b987-f780c371ee37" />
-
-Example python script:
+Use `send` function with address. Example python script:
 
 ```python
 import cv2
