@@ -31,9 +31,7 @@ image = cv2.imread('some_image.exr', -1)
 ev.send('127.0.0.1:21734', 'test', image)
 ```
 
-https://github.com/edoli/edolview/assets/2304569/d86dd66a-70e3-4d41-bccb-155132373170
-
-
+https://github.com/user-attachments/assets/1edd44fc-cae0-46f5-a080-a95073dcddbc
 
 # Using Visual Studio Code Extension
 Another way of using remote viewer feature is using [vscode extension](https://github.com/edoli/edolview-vscode). This extension can be installed in [vscode Marketplace](https://marketplace.visualstudio.com/items?itemName=edolview-vscode.edolview). After installing extension, `Send Image to EdolView` item appears on context menu of `VARIABLES` and files in `EXPLORER`. After you clicked the button data of variable or file is sent to EdolView and show the image file.
