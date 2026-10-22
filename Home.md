@@ -1,1 +1,1 @@
-Welcome to the edolview-rs wiki!
+Welcome to the edolview wiki!
